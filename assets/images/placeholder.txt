@@ -1,0 +1,9 @@
+Images copied from original project (place image files here):
+- Cruel winter with you.jpeg
+- Cruel_winter_with_you_1765451732.jpeg
+- download__14__1765986671.jpeg
+- University_time_1765987515.jpeg
+- waking_up_early_aesthetic_1765400378.jpeg
+- waking_up_early_aesthetic_1765981289.jpeg
+
+Copy the original image files from the top-level `images/` into this folder to preserve thumbnails.
